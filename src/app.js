@@ -84,7 +84,7 @@ if(el.id==="token"){selected=v;render();}else if(el.id==="requestType"){requestT
 app.addEventListener("click",e=>{const b=e.target.closest("button[data-action]");if(!b||busy)return;const a=b.dataset.action;if(a==="tab"){tab=b.dataset.tab;status="";render();return;}
 const card=b.closest("[data-request]");const reqId=card?.dataset.request,tid=card?.dataset.token;const replacement=card?.querySelector("[data-replace]")?.value;const gid=b.closest("[data-gift]")?.dataset.gift;
 run(async()=>{switch(a){
-case "request":status=await send("request",{type:requestType});break;
+case "request":await send("request",{type:requestType});status="";break;
 case "use":{const cost=Number(b.dataset.cost);if(gm){await mutate(selected,s=>spend(s,gid,cost,uuid()));status="Заряд списан";}else status=await send("use",{giftId:gid,cost});break;}
 case "grant":case "randomGrant":{const sel=a==="grant"?{type:giveType,charmId:giveId}:roll(giveType,prefs);await mutate(selected,s=>grant(s,sel.charmId,sel.type));status="Выдан: "+BY_ID[sel.charmId].name;break;}
 case "day":await mutate(selected,s=>advanceDay(s));status="Прошёл один игровой день.";break;
