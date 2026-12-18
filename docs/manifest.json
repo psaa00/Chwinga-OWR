@@ -1,16 +1,16 @@
 {
   "name": "Дары чвинга • DиDparty",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "manifest_version": 1,
   "author": "DиDparty / psaa00",
   "description": "Дары чвинга: скрытые броски, утверждение мастером, привязка к персонажам, заряды.",
   "icon": "https://psaa00.github.io/Chwinga-OWR/chwinga-icon.svg",
   "homepage_url": "https://github.com/psaa00/Chwinga-OWR",
-  "background_url": "https://psaa00.github.io/Chwinga-OWR/background.html?v=1.0.2",
+  "background_url": "https://psaa00.github.io/Chwinga-OWR/background.html",
   "action": {
     "title": "Дары чвинга",
     "icon": "https://psaa00.github.io/Chwinga-OWR/chwinga-icon.svg",
-    "popover": "https://psaa00.github.io/Chwinga-OWR/index.html?v=1.0.2",
+    "popover": "https://psaa00.github.io/Chwinga-OWR/index.html",
     "width": 460,
     "height": 620
   }
